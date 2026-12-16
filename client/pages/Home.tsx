@@ -90,7 +90,7 @@ export default function Home() {
       {/* ── Quick Tools ────────────────────────────────────────────────────── */}
       <div className="mb-12">
         <div className="flex items-center justify-between mb-5">
-          <h3 className="text-xl font-display font-bold flex items-center gap-2">
+          <h3 className="text-xl font-display font-bold uppercase flex items-center gap-2">
             <Calculator className="w-5 h-5 text-primary" />
             All Tax Planning Tools
           </h3>

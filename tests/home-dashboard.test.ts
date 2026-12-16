@@ -27,6 +27,13 @@ test('the old "Tax Planning Tools" heading text is no longer used', () => {
   assert.ok(!sectionHeadings.includes('Tax Planning Tools'), `section headings: ${JSON.stringify(sectionHeadings)}`);
 });
 
+test('the tools heading displays in capitals (ALL TAX PLANNING TOOLS)', () => {
+  const heading = [...html.matchAll(/<h3([^>]*)>([\s\S]*?)<\/h3>/g)].find((m) => m[2].replace(/<[^>]+>/g, '').trim() === 'All Tax Planning Tools');
+  assert.ok(heading, 'tools heading not found');
+  const classes = (heading[1].match(/class="([^"]*)"/)?.[1] ?? '').split(/\s+/);
+  assert.ok(classes.includes('uppercase'), `heading classes: ${JSON.stringify(classes)}`);
+});
+
 test('the tools section still shows its three cards in order', () => {
   const start = html.indexOf('All Tax Planning Tools');
   const cards = [...html.slice(start).matchAll(/<h4[^>]*>([^<]+)<\/h4>/g)].map((m) => m[1]).slice(0, 3);
