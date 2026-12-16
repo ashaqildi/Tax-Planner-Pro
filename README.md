@@ -2,7 +2,7 @@
 
 Tax Planner Pro by Ahmad. The application retains the Tax Estimated Payment Manager interface and branding from the supplied project.
 
-Migration of the supplied Replit export to Next.js 16.4.3 and TypeScript. Existing React screens, Express endpoints, PostgreSQL schema, tax algorithms, reports, and browser-storage behavior are retained. Next hosts the frontend and API in one deployment. This is a compatibility migration: Wouter and Express intentionally remain to preserve navigation and request handling.
+Migration of the supplied Replit export to Next.js (originally 16.4.3, now 16.4.6) and TypeScript. Existing React screens, Express endpoints, PostgreSQL schema, tax algorithms, reports, and browser-storage behavior are retained. Next hosts the frontend and API in one deployment. This is a compatibility migration: Wouter and Express intentionally remain to preserve navigation and request handling.
 
 Current database: Supabase tax-manager in North Virginia. The Replit snapshot has been transferred and verified: 11 clients, 10 income records and 224 payment records. Local credentials are configured in ignored .env.local; credentials and customer backups are excluded from the ZIP. See [database migration results](docs/DATABASE_MIGRATION.md). The owner reports the GitHub-linked Vercel deployment is working. See docs/CI_CD.md for the feature-to-release process; each environment needs its own server-only DATABASE_URL configuration.
 
